@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harren Pomada - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+</head>
+<body>
+    <!-- Brand Logo -->
+    <div class="nav-brand">My Portfolio</div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <ul>
+            <li><a href="#home" class="nav-link active">🏠 Home</a></li>
+            <li><a href="#about" class="nav-link">👤 About</a></li>
+            <li><a href="#education" class="nav-link">🎓 Education</a></li>
+            <li><a href="#skills" class="nav-link">💻 Skills</a></li>
+            <li><a href="#experiences" class="nav-link">💼 Experiences</a></li>
+            <li><a href="#projects" class="nav-link">📁 Projects</a></li>
+            <li><a href="#github" class="nav-link">💾 GitHub</a></li>
+            <li><a href="#achievements" class="nav-link">🏆 Achievements</a></li>
+            <li><a href="#contact" class="nav-link">✉️ Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="card">
+            <img src="harrenpic.jpg" alt="Harren Pomada" class="profile-img">
+            <h1>Harren Pomada</h1>
+            <p class="subtitle">BSIT Student | Aspiring Web Developer</p>
+            <p class="description">
+                I am a motivated Information Technology student with a strong interest in web development and system design. I enjoy building functional, user-focused applications using Java and continuously improving my skills in software development, UI design, and problem-solving. I value clean code, practical solutions, and learning through hands-on projects.
+            </p>
+            <a href="#projects" class="btn">View Projects →</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="card">
+            <h2 class="section-title">About Me</h2>
+            <p class="about-text">
+                I'm a Bachelor of Science in Information Technology student driven by a passion for web development and crafting meaningful digital experiences. What started as curiosity has evolved into a dedication to building innovative solutions.
+            </p>
+            <p class="about-text">
+                As I pursue my degree, I focus on building a strong foundation in programming, systems design, and user experience, with an emphasis on clean code and user-centered interfaces.
+            </p>
+
+            <a href="https://www.linkedin.com/in/harren-pomada-b9b0583b1" target="_blank">
+                    🔗 LinkedIn Profile
+            </a>
+            <div class="focus-areas">
+                <h3>Areas of Focus</h3>
+                <div class="tags">
+                    <div class="tag">💻 Java Development</div>
+                    <div class="tag">🎨 UI/UX Design</div>
+                    <div class="tag">🗄️ System Architecture</div>
+                    <div class="tag">📚 Continuous Learning</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <div class="container">
+            <h2 class="education-title">Education Background</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-icon">📚</div>
+                    <div class="education-level">Primary Education</div>
+                    <h3 class="education-school">Daet Elementary School</h3>
+                    <p class="education-period">Completed</p>
+                    <span class="education-status">Graduated</span>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">📖</div>
+                    <div class="education-level">Secondary Education</div>
+                    <h3 class="education-school">Alawihao National High School</h3>
+                    <p class="education-period">Completed</p>
+                    <span class="education-status">Graduated</span>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">🎯</div>
+                    <div class="education-level">Senior High School</div>
+                    <h3 class="education-school">Camarines Norte Senior High School</h3>
+                    <p class="education-period">Completed</p>
+                    <span class="education-status">Graduated</span>
+                </div>
+
+                <div class="education-card current">
+                    <div class="education-icon">🎓</div>
+                    <div class="education-level">College Education</div>
+                    <h3 class="education-school">Camarines Norte State College</h3>
+                    <p class="education-period">2nd Year - BS Information Technology</p>
+                    <span class="education-status">Currently Enrolled</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="skills-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Java</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML</span>
+                            <span class="skill-percent">82%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">CSS</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Problem Solving</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Team Collaboration</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Time Management</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section id="experiences">
+        <div class="container">
+            <h2 class="experiences-title">Experiences & Leadership</h2>
+            <div class="experiences-grid">
+                <div class="experience-card">
+                    <div class="experience-icon">🎤</div>
+                    <div class="experience-header">
+                        <h3 class="experience-title">CNSHS Research Summit</h3>
+                        <span class="experience-year">2024</span>
+                    </div>
+                    <p class="experience-role">Co-Leader & Presenter</p>
+                    <p class="experience-description">
+                        Participated in and co-led our group at the CNSHS Research Summit held at SM City Daet, showcasing research findings and innovative solutions.
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-icon">💼</div>
+                    <div class="experience-header">
+                        <h3 class="experience-title">CNSHS Business Expo</h3>
+                        <span class="experience-year">2024</span>
+                    </div>
+                    <p class="experience-role">Team Leader & Organizer</p>
+                    <p class="experience-description">
+                        Led our team in organizing and presenting at the CNSHS Business Expo, demonstrating entrepreneurial skills and business acumen.
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-icon">🌱</div>
+                    <div class="experience-header">
+                        <h3 class="experience-title">4H Club Alawihao</h3>
+                        <span class="experience-year">2022-2023</span>
+                    </div>
+                    <p class="experience-role">Officer</p>
+                    <p class="experience-description">
+                        Served as an officer of the 4H Club Alawihao, actively participating in community service, leadership development, and agricultural activities.
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-icon">👥</div>
+                    <div class="experience-header">
+                        <h3 class="experience-title">Collaborative Projects</h3>
+                        <span class="experience-year">Ongoing</span>
+                    </div>
+                    <p class="experience-role">Team Member</p>
+                    <p class="experience-description">
+                        Collaborated with classmates on various school projects that required teamwork, time management, and problem-solving skills.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="projects-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="gymsystem.png" alt="Gym Management System" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Gym Management System</h3>
+                        <p class="project-description">
+                            A Java desktop app for managing members, classes, trainers, payments, and reports with a user-friendly interface.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="paradisoWeb.png" alt="Paradiso Verde Website" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Paradiso Verde Organic Farm & Resort Website</h3>
+                        <p class="project-description">
+                            A modern, mobile-friendly website for Paradiso Verde Organic Farm and Resort, showcasing services, rooms, and bookings with a responsive design and easy-to-manage content.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="SnakeHunt.png" alt="Snake Hunt Game" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Snake Hunt Game</h3>
+                        <p class="project-description">
+                            A Java console adventure game that practices player's knowledge about Java.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="MonkeyGame.jpg" alt="Monkey Card Game" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Monkey Game</h3>
+                        <p class="project-description">
+                            A simple Java console game inspired by a classic card game, where players draw and compare cards using basic game logic, turn-based flow, and console interaction.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="TurboCarWash.jpg" alt="Turbo Car Wash Game" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Turbo Car Wash Game</h3>
+                        <p class="project-description">
+                            A simple Java console queueing game that tests player's general knowledge.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="Alamatiko.png" alt="Alamatiko" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Alamatiko App</h3>
+                        <p class="project-description">
+                            A reading application for Filipino Alamat and Epics.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="printToBeeSystem.png" alt="Printing Service Order & Inventory Management System" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Printing Service Order & Inventory Management System</h3>
+                        <p class="project-description">
+                            A Java-based desktop application for printing businesses that automates order recording, inventory management, and order tracking, with real-time updates, reports, and multi-user LAN support to improve efficiency and accuracy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Section -->
+    <section id="github">
+        <div class="container">
+            <h2 class="github-title">GitHub Projects</h2>
+            <p class="github-subtitle">Latest repositories from my GitHub profile</p>
+
+            <!-- Loading State -->
+            <div id="githubLoading" class="github-loading">
+                <div class="loading-spinner"></div>
+                <p>Loading repositories...</p>
+            </div>
+
+            <!-- Empty State -->
+            <div id="githubEmpty" class="github-empty" style="display: none;">
+                <div class="empty-icon">📦</div>
+                <p class="empty-message">No repositories found yet. Check back soon!</p>
+            </div>
+
+            <!-- Error State -->
+            <div id="githubError" class="github-error" style="display: none;">
+                <div class="error-icon">⚠️</div>
+                <p class="error-message">Unable to load repositories.</p>
+            </div>
+
+            <!-- Repositories Grid -->
+            <div id="repoList" class="github-repo-grid"></div>
+
+            <!-- GitHub Profile Link -->
+            <div class="github-footer">
+                <a href="https://github.com/harrenpomada0802-sys" target="_blank" rel="noopener noreferrer" class="github-profile-link">
+                    💾 View Full GitHub Profile →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements">
+        <div class="container">
+            <h2 class="achievements-title">Achievements & Awards</h2>
+            <div class="timeline">
+                <div class="achievement-item">
+                    <div class="timeline-dot"></div>
+                    <div class="achievement-content">
+                        <div class="achievement-icon">🥉</div>
+                        <div class="achievement-header">
+                            <span class="achievement-title">With Honors</span>
+                            <span class="achievement-year">2022</span>
+                        </div>
+                        <p class="achievement-description">
+                            Academic Excellence Award for maintaining GPA 94%
+                        </p>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <div class="timeline-dot"></div>
+                    <div class="achievement-content">
+                        <div class="achievement-icon">🥈</div>
+                        <div class="achievement-header">
+                            <span class="achievement-title">With High Honors</span>
+                            <span class="achievement-year">2023</span>
+                        </div>
+                        <p class="achievement-description">
+                            Academic Excellence Award for maintaining GPA 95%
+                        </p>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <div class="timeline-dot"></div>
+                    <div class="achievement-content">
+                        <div class="achievement-icon">🥈</div>
+                        <div class="achievement-header">
+                            <span class="achievement-title">With High Honors</span>
+                            <span class="achievement-year">2024</span>
+                        </div>
+                        <p class="achievement-description">
+                            Academic Excellence Award for maintaining GPA 96%
+                        </p>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <div class="timeline-dot"></div>
+                    <div class="achievement-content">
+                        <div class="achievement-icon">🤖🎖️</div>
+                        <div class="achievement-header">
+                            <span class="achievement-title">Best Capstone Project/Best Innovation</span>
+                            <span class="achievement-year">2024</span>
+                        </div>
+                        <p class="achievement-description">
+                            Recognized for outstanding innovation and implementation
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="contact-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Connect with me</h3>
+                    <p class="contact-text">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+                    </p>
+                    <div class="contact-methods">
+                        <a href="/cdn-cgi/l/email-protection#87efe6f5f5e2e9f7e8eae6e3e6b6b5b4b3c7e0eae6eeeba9e4e8ea" class="contact-method">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <div style="font-weight: 600;">Email</div>
+                                <div style="font-size: 0.9em;"><span class="__cf_email__" data-cfemail="442c253636212a342b2925202575767770042329252d286a272b29">[email&#160;protected]</span></div>
+                            </div>
+                        </a>
+                        <a href="https://www.facebook.com/harrenpomada.1234" target="_blank" class="contact-method">
+                            <div class="contact-icon">💻</div>
+                            <div>
+                                <div style="font-weight: 600;">Facebook</div>
+                                <div style="font-size: 0.9em;">https://www.facebook.com/harrenpomada.1234</div>
+                            </div>
+                        </a>
+                        <a href="tel:09944851763" class="contact-method">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <div style="font-weight: 600;">Contact Number</div>
+                                <div style="font-size: 0.9em;">09944851763</div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Map Section -->
+                    <div class="card" style="margin-top: 30px;">
+                        <h3 style="text-align:center;">📍 My Location</h3>
+                        <div id="map"></div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send a message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message ✈️</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Feedback Section -->
+            <section id="feedbackSection">
+                <div class="feedback-container">
+                    <h2 class="section-title">Leave a Feedback</h2>
+                    <p class="subtitle" style="text-align: center;">Your thoughts help me improve ✨</p>
+                    
+                    <div class="feedback-grid">
+                        <!-- Left: Feedback Form -->
+                        <div class="feedback-form-panel card">
+                            <h3>Share Your Thoughts</h3>
+                            <form id="feedbackForm">
+                                <div class="form-group">
+                                    <label for="fbName">Name</label>
+                                    <input type="text" id="fbName" placeholder="Your name" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="fbMessage">Feedback</label>
+                                    <textarea id="fbMessage" placeholder="Write your feedback here..." required></textarea>
+                                </div>
+
+                                <button type="submit" class="btn" id="fbSubmit">Submit Feedback</button>
+                            </form>
+                        </div>
+
+                        <!-- Right: Feedback List -->
+                        <div class="feedback-display-panel card">
+                            <h3>Recent Feedback</h3>
+                            <div id="feedbackList" class="feedback-list"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- Help Button -->
+    <div class="help-btn" title="Help">?</div>
+
+    <!-- EmailJS SDK -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        emailjs.init("6IZOqB39pN4sJ6La_");
+
+        
+    </script>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <script>
+    const map = L.map("map").setView([14.1347, 122.9226], 13);
+
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "© <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a> contributors"
+    }).addTo(map);
+
+    L.marker([14.1347, 122.9226])
+        .addTo(map)
+        .bindPopup("📍 Harren's Location")
+        .openPopup();
+    </script>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
